@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>December 2026 Calendar</title>
+
+    <style>
+
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: teal;
+            font-size: 35px;
+        }
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 2px solid #333;
+            padding: 20px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        th {
+            background-color: teal;
+            color: white;
+        }
+
+        td {
+            background-color: white;
+        }
+
+        /* Highlight Saturday and Sunday */
+        .weekend {
+            background-color: #fff2cc;
+        }
+
+        /* Highlight December 25 */
+        .special {
+            background-color: #ffb3b3;
+            color: darkred;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>December 2026</h1>
+
+    <table>
+
+        <!-- Weekday headings -->
+        <tr>
+            <th>Sunday</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+        </tr>
+
+        <!-- First week -->
+        <tr>
+            <td></td>
+            <td></td>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td class="weekend">5</td>
+        </tr>
+
+        <!-- Second week -->
+        <tr>
+            <td class="weekend">6</td>
+            <td>7</td>
+            <td>8</td>
+            <td>9</td>
+            <td>10</td>
+            <td>11</td>
+            <td class="weekend">12</td>
+        </tr>
+
+        <!-- Third week -->
+        <tr>
+            <td class="weekend">13</td>
+            <td>14</td>
+            <td>15</td>
+            <td>16</td>
+            <td>17</td>
+            <td>18</td>
+            <td class="weekend">19</td>
+        </tr>
+
+        <!-- Fourth week -->
+        <tr>
+            <td class="weekend">20</td>
+            <td>21</td>
+            <td>22</td>
+            <td>23</td>
+            <td>24</td>
+            <td class="special">25</td>
+            <td class="weekend">26</td>
+        </tr>
+
+        <!-- Fifth week -->
+        <tr>
+            <td class="weekend">27</td>
+            <td>28</td>
+            <td>29</td>
+            <td>30</td>
+            <td>31</td>
+            <td></td>
+            <td></td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
