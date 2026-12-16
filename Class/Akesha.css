@@ -1,0 +1,76 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #ffffff;
+    border: 3px solid #222222;
+
+    padding: 15px 25px;
+    margin: 25px;
+}
+
+/* Logo Section */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    background-color: #164e46;
+    color: #e6b65c;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo h2 {
+    color: #164e46;
+    font-size: 22px;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+/* Hyperlinks */
+.nav-links li a {
+    text-decoration: none;
+    color: #52665e;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-links li a:hover {
+    color: #c28c39;
+    background-color: #f3eee5;
+
+    padding: 8px 12px;
+    border-radius: 5px;
+}
